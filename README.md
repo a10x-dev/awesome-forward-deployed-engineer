@@ -92,12 +92,16 @@ Structured ways to build FDE skills, from free to institutional:
 - [fde.academy (Futurense × IIT Roorkee)](https://fde.academy/) — Institutional PGP cohort program.
 - [Building agents — Anthropic docs](https://docs.anthropic.com/en/docs/build-with-claude/agents) — Free, authoritative, hands-on.
 - [DeepLearning.AI short courses](https://www.deeplearning.ai/short-courses/) — Free/low-cost applied LLM and agent courses.
+- [FDE Council Framework v0.5](https://www.fdecouncil.com/framework/) - Free, open map of 11 core FDE domains and three levels, useful for finding the domains where you have no evidence yet. Public draft, not a certification.
+
 
 ## Jobs & Salary Data
 
 - [FDE Pulse](https://fdepulse.com/) — Live FDE job board and salary data.
 - [Palantir careers](https://jobs.lever.co/palantir) — Source-of-truth FDE and FDSE listings.
 - [Paraform — FDE hiring & comp benchmarks](https://www.paraform.com/blog/forward-deployed-ai-engineer) — Market comp ranges by level.
+- [FDE Council salary report](https://www.fdecouncil.com/research/) - US FDE total compensation cited by level, city and employer from Levels.fyi data (Dec 6, 2026 snapshot), with a free CSV.
+
 
 ## Newsletters & Communities
 
