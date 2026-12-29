@@ -103,6 +103,7 @@ Structured ways to build FDE skills, from free to institutional:
 
 - [The Pragmatic Engineer](https://newsletter.pragmaticengineer.com/) — Regular coverage of the FDE role and market.
 - [The New Stack](https://thenewstack.io/) — Ongoing reporting on AI deployment engineering.
+- [Certified AI Consultant Program](https://szymonpaluch.com/forward-deployed-engineer-program) — A selective, paid community for experienced developers to discuss client delivery with working consultants in live sessions and on Discord. Exam fees are separate.
 
 ## Contributing
 
